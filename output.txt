@@ -1,0 +1,11 @@
+Line	Suspiciousness	Rank	(1,)	(2,)	(3,)	(4,)	(5,)	(-1,)
+1	0.5		3	        return True		#bug
+2	0.5		3	def is_prime(number):
+3	0.0		1	    if number < 0:
+4	0.0		9	    if number in (0, 1):
+5	0.0		9	        return False
+6	0.0		9	    for element in range(2, number):
+7	0.0		9	        if number % element == 0:
+8	0.0		9	            return False
+9	1.0		9	    return True
+				True		True		True		True		True		False
